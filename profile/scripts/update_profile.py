@@ -38,6 +38,8 @@ OWNER = "CSalcedoDataBI"
 SITE = "https://csalcedodatabi.com"
 RSS_URL = f"{SITE}/rss.xml"
 GALLERY_REPO = "PowerBI-Deneb"
+# Lo que hace plantilla a una carpeta de la galeria: su spec o su informe.
+TEMPLATE_EXTENSIONS = (".json", ".pbip", ".pbix")
 
 MAX_POSTS = 5
 MAX_TEMPLATES = 5
@@ -215,12 +217,31 @@ def fecha_de_alta(repo: str, carpeta: str) -> str | None:
     return commits[0]["commit"]["committer"]["date"]
 
 
+def template_folders(paths: list[str]) -> list[str]:
+    """Carpetas de primer nivel que son plantillas de verdad.
+
+    Una carpeta cuenta si tiene, a cualquier profundidad, un archivo con
+    TEMPLATE_EXTENSIONS: el spec (.json), el proyecto (.pbip) o el informe
+    (.pbix). Asi una carpeta de apoyo como `tools/` (solo un .ps1) no se
+    anuncia como plantilla, sin mantener una lista negra de nombres.
+    """
+    carpetas: set[str] = set()
+    for path in paths:
+        carpeta, sep, resto = path.partition("/")
+        if sep and resto.lower().endswith(TEMPLATE_EXTENSIONS):
+            carpetas.add(carpeta)
+    return sorted(carpetas)
+
+
 def fetch_templates() -> list[str]:
     """Plantillas de la galeria, de la mas reciente a la mas antigua."""
-    tree = rest(f"/repos/{OWNER}/{GALLERY_REPO}/contents")
-    dirs = [e["name"] for e in tree if e["type"] == "dir"]
+    tree = rest(f"/repos/{OWNER}/{GALLERY_REPO}/git/trees/HEAD?recursive=1")
+    if tree.get("truncated"):
+        raise RuntimeError("el arbol de la galeria llego truncado")
+    blobs = [e["path"] for e in tree["tree"] if e["type"] == "blob"]
+    dirs = template_folders(blobs)
     if not dirs:
-        raise RuntimeError("la galeria no tiene carpetas")
+        raise RuntimeError("la galeria no tiene carpetas de plantilla")
 
     fechas: list[tuple[str, str]] = []
     for name in dirs:
