@@ -22,7 +22,7 @@ copian y pegan, y automatización que quita el trabajo manual de en medio.
 </p>
 
 <!-- actividad:start -->
-<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>38</b> plantillas Deneb · <b>21</b> repos públicos · <b>6330</b> commits en 12 meses</p>
+<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>38</b> plantillas Deneb · <b>22</b> repos públicos · <b>845</b> commits en 12 meses</p>
 <!-- actividad:end -->
 
 ## Lo que hago, en imágenes
