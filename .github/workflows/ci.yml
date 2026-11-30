@@ -45,7 +45,9 @@ jobs:
             --fail-under=8.0
 
       - name: Run tests
-        run: python -m pytest telemetry/scripts/test_snapshot.py -v --tb=short
+        run: >-
+          python -m pytest telemetry/scripts/test_snapshot.py
+          profile/scripts/test_update_profile.py -v --tb=short
 
       - name: Validate repos.json
         run: |

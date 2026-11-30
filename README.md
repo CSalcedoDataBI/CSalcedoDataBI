@@ -22,7 +22,7 @@ copian y pegan, y automatización que quita el trabajo manual de en medio.
 </p>
 
 <!-- actividad:start -->
-<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>38</b> plantillas Deneb · <b>22</b> repos públicos · <b>845</b> commits en 12 meses</p>
+<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>37</b> plantillas Deneb · <b>22</b> repos públicos · <b>845</b> commits en 12 meses</p>
 <!-- actividad:end -->
 
 ## Lo que hago, en imágenes
@@ -143,11 +143,11 @@ Todo en [csalcedodatabi.com/blog](https://csalcedodatabi.com/blog)
 ### Plantillas nuevas en la galería
 
 <!-- plantillas:start -->
-- [tools](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/tools) — 27 nov 2026
 - [Tendencia IBCS Ano Anterior](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Tendencia_IBCS_Ano_Anterior) — 10 nov 2026
 - [Momentum Medias Moviles](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Momentum_Medias_Moviles) — 10 nov 2026
 - [Mapa Mundial Ventas Pais](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Mapa_Mundial_Ventas_Pais) — 10 nov 2026
 - [Benchmark Ventas Por Pais](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Benchmark_Ventas_Por_Pais) — 10 nov 2026
+- [Herencia Del Formato De Medida](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Herencia_Del_Formato_De_Medida) — 3 sep 2026
 <!-- plantillas:end -->
 
 Todas en [la galería](https://csalcedodatabi.com/deneb)
