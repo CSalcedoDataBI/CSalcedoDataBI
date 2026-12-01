@@ -18,6 +18,7 @@ copian y pegan, y automatización que quita el trabajo manual de en medio.
   <a href="https://csalcedodatabi.com/recursos/galeria-svg/"><img src="https://img.shields.io/badge/Galer%C3%ADa-SVG-0D9488?style=for-the-badge&labelColor=0B1A17&logo=svg&logoColor=white" alt="Galería SVG"></a>
   <a href="https://www.youtube.com/@CSalcedoDataBI"><img src="https://img.shields.io/badge/YouTube-Canal-0D9488?style=for-the-badge&labelColor=0B1A17&logo=youtube&logoColor=white" alt="YouTube Canal"></a>
   <a href="https://www.linkedin.com/in/cristobal-salcedo"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0D9488?style=for-the-badge&labelColor=0B1A17&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5aDR2MTJIM3pNOSA5aDMuOHYxLjdoLjFjLjUtMSAxLjgtMiAzLjgtMiA0IDAgNC44IDIuNiA0LjggNlYyMWgtNHYtNS42YzAtMS4zIDAtMy0xLjktM3MtMi4xIDEuNC0yLjEgMi45VjIxSDl6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn Perfil"></a>
+  <a href="https://www.reddit.com/r/PowerBIVisuals/"><img src="https://img.shields.io/badge/Reddit-Comunidad-0D9488?style=for-the-badge&labelColor=0B1A17&logo=reddit&logoColor=white" alt="Reddit Comunidad r/PowerBIVisuals"></a>
   <a href="mailto:contacto@csalcedodatabi.com"><img src="https://img.shields.io/badge/Contacto-correo-0D9488?style=for-the-badge&labelColor=0B1A17&logo=gmail&logoColor=white" alt="Contacto correo"></a>
 </p>
 
