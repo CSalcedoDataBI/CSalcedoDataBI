@@ -68,6 +68,30 @@ personalizados. Cuatro visuales (ranking, pendiente anual, pictograma y estrella
 [la galería SVG](https://csalcedodatabi.com/recursos/galeria-svg/) y en
 [PowerBI-SVG](https://github.com/CSalcedoDataBI/PowerBI-SVG).
 
+## En movimiento
+
+Los visuales más nuevos, gratis y con su PBIP de ejemplo. Cada imagen lleva a su ficha.
+
+<a href="https://csalcedodatabi.com/deneb/treemap-ventas-subcategoria/">
+  <img src="profile/showcase/treemap-ventas-margen.gif" alt="Treemap de ventas y margen por subcategoría: el tamaño es la venta y el color el margen; Video Game Consoles aparece en rojo con margen negativo" width="400">
+</a>
+<a href="https://csalcedodatabi.com/deneb/sankey-canal-segmento-categoria/">
+  <img src="profile/showcase/sankey-canal-segmento.gif" alt="Sankey de canal a segmento de cliente y a categoría: los flujos se resaltan al pasar el ratón" width="400">
+</a>
+
+**Treemap de ventas y margen** (Deneb) — ¿qué vende mucho sin ganar dinero? El tamaño es la venta; el color, el margen.
+**Sankey canal → segmento → categoría** (Deneb) — qué clientes sostienen cada categoría y por qué canal llegan.
+
+<a href="https://csalcedodatabi.com/recursos/galeria-html/seguimiento-entregas/">
+  <img src="profile/showcase/seguimiento-entregas.gif" alt="Seguimiento de entregas como una ruta de reparto: una parada por día, la mitad de los pedidos llega el día 4 y el 95 % el día 7" width="400">
+</a>
+<a href="https://csalcedodatabi.com/recursos/galeria-html/ticket-cliente-medio/">
+  <img src="profile/showcase/ticket-cliente-medio.gif" alt="Ticket de caja del cliente medio: lo que gasta en un año, en cuántos pedidos, por categoría y cuánto ahorra en descuentos" width="400">
+</a>
+
+**Seguimiento de entregas** (HTML) — cuántos días tarda un pedido, dibujado como una ruta de reparto.
+**Ticket del cliente medio** (HTML) — el año de tu cliente típico, contado como un ticket de caja.
+
 ## Referencias para agentes de IA
 
 Cuando un agente escribe DAX, M o un spec de Deneb, inventa nombres de funciones y
