@@ -23,7 +23,7 @@ copian y pegan, y automatización que quita el trabajo manual de en medio.
 </p>
 
 <!-- actividad:start -->
-<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>37</b> plantillas Deneb · <b>22</b> repos públicos · <b>845</b> commits en 12 meses</p>
+<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>43</b> plantillas Deneb · <b>22</b> repos públicos · <b>978</b> commits en 12 meses</p>
 <!-- actividad:end -->
 
 ## Lo que hago, en imágenes
@@ -124,7 +124,7 @@ de Anthropic.
 
 **Referencias para agentes de IA — plugins de Claude Code**
 
-- [dax-for-agents](https://github.com/CSalcedoDataBI/dax-for-agents) — Cada función DAX con su firma, dónde es válida y las trampas que la doc no cuenta. · ★ 3
+- [dax-for-agents](https://github.com/CSalcedoDataBI/dax-for-agents) — Cada función DAX con su firma, dónde es válida y las trampas que la doc no cuenta. · ★ 4
 - [powerquery-m-for-agents](https://github.com/CSalcedoDataBI/powerquery-m-for-agents) — Cada función de Power Query M, exportada del propio motor. · ★ 4
 - [vega-for-agents](https://github.com/CSalcedoDataBI/vega-for-agents) — Vega y Vega-Lite desde sus esquemas oficiales: Deneb sin propiedades inventadas.
 - [tmdl-for-agents](https://github.com/CSalcedoDataBI/tmdl-for-agents) — TMDL para escribir modelos semánticos como código (pre-release).
@@ -168,11 +168,11 @@ Todo en [csalcedodatabi.com/blog](https://csalcedodatabi.com/blog)
 ### Plantillas nuevas en la galería
 
 <!-- plantillas:start -->
-- [Tendencia IBCS Ano Anterior](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Tendencia_IBCS_Ano_Anterior) — 10 nov 2026
-- [Momentum Medias Moviles](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Momentum_Medias_Moviles) — 10 nov 2026
-- [Mapa Mundial Ventas Pais](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Mapa_Mundial_Ventas_Pais) — 10 nov 2026
-- [Benchmark Ventas Por Pais](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Benchmark_Ventas_Por_Pais) — 10 nov 2026
-- [Herencia Del Formato De Medida](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Herencia_Del_Formato_De_Medida) — 3 sep 2026
+- [Barras Ventas Margen Subcategoria](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Barras_Ventas_Margen_Subcategoria) — 3 dic 2026
+- [Resaltado Cruzado Deneb](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Resaltado_Cruzado_Deneb) — 3 dic 2026
+- [Segmentador Medidas Parametro Campo](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Segmentador_Medidas_Parametro_Campo) — 3 dic 2026
+- [Treemap Ventas Subcategoria](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Treemap_Ventas_Subcategoria) — 1 dic 2026
+- [Sankey Canal Segmento Categoria](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Sankey_Canal_Segmento_Categoria) — 1 dic 2026
 <!-- plantillas:end -->
 
 Todas en [la galería](https://csalcedodatabi.com/deneb)
