@@ -23,7 +23,7 @@ copian y pegan, y automatización que quita el trabajo manual de en medio.
 </p>
 
 <!-- actividad:start -->
-<p align="center"><b>41</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>43</b> plantillas Deneb · <b>22</b> repos públicos · <b>978</b> commits en 12 meses</p>
+<p align="center"><b>47</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>43</b> plantillas Deneb · <b>22</b> repos públicos · <b>1025</b> commits en 12 meses</p>
 <!-- actividad:end -->
 
 ## Lo que hago, en imágenes
@@ -156,11 +156,11 @@ de Anthropic.
 ### En el blog
 
 <!-- blog:start -->
-- [pandas, Polars, Spark y T-SQL para agentes de IA](https://csalcedodatabi.com/blog/pandas-polars-spark-tsql-for-agents/) — 5 nov 2026
-- [ubl-star: la factura electrónica es el XML, no el PDF](https://csalcedodatabi.com/blog/ubl-star/) — 5 nov 2026
-- [Power Query M para agentes: powerquery-m-for-agents](https://csalcedodatabi.com/blog/powerquery-m-for-agents/) — 5 nov 2026
-- [vega-for-agents: Vega y Vega-Lite sin nombres inventados](https://csalcedodatabi.com/blog/vega-for-agents/) — 5 nov 2026
-- [Formato de fechas en Power BI: grupos de cálculo y Deneb](https://csalcedodatabi.com/blog/formato-fechas-grupos-calculo-deneb/) — 23 sep 2026
+- [PREVIOUS, NEXT, FIRST y LAST en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-fila-vecina/) — 12 dic 2026
+- [RUNNINGSUM, MOVINGAVERAGE y RANGE en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-acumulados-ventanas/) — 10 dic 2026
+- [Campos de apoyo en Deneb: cómo configurarlos](https://csalcedodatabi.com/blog/campos-apoyo-deneb/) — 9 dic 2026
+- [Cálculos visuales en Power BI: qué son y cuándo usarlos](https://csalcedodatabi.com/blog/calculos-visuales-power-bi/) — 8 dic 2026
+- [Tabla calendario en Power BI con Power Query: función gratis](https://csalcedodatabi.com/blog/tabla-calendario-power-bi/) — 8 dic 2026
 <!-- blog:end -->
 
 Todo en [csalcedodatabi.com/blog](https://csalcedodatabi.com/blog)
