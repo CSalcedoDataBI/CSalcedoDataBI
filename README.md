@@ -196,10 +196,6 @@ depende de un dominio que no sea mío. Todo lo que escribe es **texto**, no imá
 con texto dentro se encoge con la columna y en un móvil queda ilegible, además de invisible
 para un lector de pantalla.
 
-Este repositorio además mide el tráfico de los repos públicos de la cuenta — el detalle del
-sistema de telemetría está en [`telemetry/`](telemetry/) y el histórico graficado en
-[`docs/`](docs/).
-
 ## Hablemos
 
 Estoy abierto a colaboraciones y proyectos de BI, Power BI, Deneb/Vega y Microsoft Fabric.
