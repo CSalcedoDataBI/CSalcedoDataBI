@@ -14,7 +14,7 @@ north is `FICHA.md` at the repo root.
 1. Read `FICHA.md` in full. If its approval line has no date, or `FICHA.md` changed in a later commit
    than that approval, do not merge: propose that the card be approved again.
 2. Read the issue the PR answers. Without an issue there is nothing to compare against: propose
-   creating it.
+   creating it. A typo-only fix needs no issue.
 3. Check that `main` requires the `lint-and-test` check and that it is green on the head commit.
 
 ## What a PR must meet
