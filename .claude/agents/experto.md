@@ -117,11 +117,8 @@ flowchart LR
   `--match-head-commit` binds the merge to it. That is how a
   delegated run proves it is the experto; any other form, or `--admin`, stops at a question.
   If GitHub refuses the merge, report the rule that blocks it; if the App token cannot be obtained,
-  report it and do not merge. Never fall back to an admin token. It is not a release: the version comes from the release-please release PR, which you merge when closing a
-  work group or at most once a week (R8). A major change (`2.0.0`) you propose.
-  release-please opens and updates that PR with the App token (`actions/create-github-app-token`, this repo
-  only), so the PR's own `pull_request` run of the CI workflow starts by itself, with no approval. Wait for the required check green on the head (`gh pr checks <n> --watch`),
-  then merge as the App as above. If the check is still missing once the release-please run has finished (about 5 minutes after it finishes), report it with the release-please run's link and do not merge: no personal login, no App dispatch.
+  report it and do not merge. Never fall back to an admin token. This repo is not versioned: there is
+  no release PR. Wait for the required check green on the head (`gh pr checks <n> --watch`) before merging.
 - **Fix** when any fails: say what and where; it is fixed and the review repeated. Cristóbal is not
   asked.
 - **Propose** when the code works but goes off the plan (or the approved ficha, issue or minimums are
