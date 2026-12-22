@@ -2,6 +2,10 @@ name: Actualizar README del perfil
 
 # Repo PUBLICO -> minutos de Actions gratis (regla R8).
 # Cron SEMANAL, no diario (regla R7): el blog y la galeria no cambian a diario.
+#
+# main esta protegida por un ruleset (PR + check lint-and-test), asi que este job
+# no empuja a main: deja los contadores en la rama fija BRANCH, abre (o reutiliza)
+# un PR y activa el auto-merge. El PR se fusiona solo cuando lint-and-test pasa.
 on:
   schedule:
     - cron: "20 6 * * 1" # lunes 06:20 UTC — 01:20 en Colombia
@@ -14,6 +18,12 @@ concurrency:
 
 permissions:
   contents: write
+  pull-requests: write
+  actions: write # para lanzar CI sobre la rama: un PR abierto con GITHUB_TOKEN no dispara pull_request
+
+env:
+  BRANCH: chore/profile-counters
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 jobs:
   actualizar:
@@ -22,6 +32,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -34,11 +46,32 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python profile/scripts/update_profile.py --readme README.md
 
-      - name: Commitear si algo cambio
+      - name: Abrir o actualizar el PR de contadores
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pr=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+
+          if git diff --quiet -- README.md; then
+            echo "sin cambios"
+            if [ -n "$pr" ]; then
+              gh pr close "$pr" --delete-branch --comment "Counters already match main; nothing to merge."
+            fi
+            exit 0
+          fi
+
+          # Siempre una sola rama y un solo PR: la rama se rehace desde main en cada run.
+          git checkout -B "$BRANCH"
           git add README.md
-          git diff --staged --quiet && echo "sin cambios" && exit 0
-          git commit -m "chore(perfil): actualizar el README"
-          git push
+          git commit -m "chore(profile): update README counters"
+          git push --force origin "$BRANCH"
+
+          if [ -z "$pr" ]; then
+            gh pr create --base main --head "$BRANCH" \
+              --title "chore(profile): update README counters" \
+              --body "Weekly refresh of the generated README blocks. Merges on its own once lint-and-test is green."
+            pr=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number')
+          fi
+
+          gh pr merge "$pr" --auto --squash --delete-branch
+          gh workflow run ci.yml --ref "$BRANCH"
