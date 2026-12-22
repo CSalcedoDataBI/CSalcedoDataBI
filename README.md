@@ -23,7 +23,7 @@ copian y pegan, y automatización que quita el trabajo manual de en medio.
 </p>
 
 <!-- actividad:start -->
-<p align="center"><b>50</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>43</b> plantillas Deneb · <b>22</b> repos públicos · <b>1029</b> commits en 12 meses</p>
+<p align="center"><b>52</b> <a href="https://csalcedodatabi.com/blog">artículos en el blog</a> · <b>45</b> plantillas Deneb · <b>22</b> repos públicos · <b>1034</b> commits en 12 meses</p>
 <!-- actividad:end -->
 
 ## Lo que hago, en imágenes
@@ -157,11 +157,11 @@ de Anthropic.
 ### En el blog
 
 <!-- blog:start -->
+- [Banda de volatilidad en Power BI con cálculos visuales](https://csalcedodatabi.com/blog/banda-volatilidad-power-bi/) — 21 dic 2026
+- [Mapa coroplético en Power BI con Deneb: EE. UU. y Colombia](https://csalcedodatabi.com/blog/mapas-coropleticos-deneb/) — 21 dic 2026
 - [El formato de un cálculo visual en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-formato/) — 19 dic 2026
 - [LOOKUP y LOOKUPWITHTOTALS en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-lookup/) — 17 dic 2026
 - [COLLAPSE, EXPAND e ISATLEVEL en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-niveles/) — 15 dic 2026
-- [PREVIOUS, NEXT, FIRST y LAST en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-fila-vecina/) — 12 dic 2026
-- [RUNNINGSUM, MOVINGAVERAGE y RANGE en Power BI](https://csalcedodatabi.com/blog/calculos-visuales-acumulados-ventanas/) — 10 dic 2026
 <!-- blog:end -->
 
 Todo en [csalcedodatabi.com/blog](https://csalcedodatabi.com/blog)
@@ -169,11 +169,11 @@ Todo en [csalcedodatabi.com/blog](https://csalcedodatabi.com/blog)
 ### Plantillas nuevas en la galería
 
 <!-- plantillas:start -->
+- [Mapa EEUU Ventas Estado](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Mapa_EEUU_Ventas_Estado) — 21 dic 2026
+- [Mapa Colombia Ventas Departamento](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Mapa_Colombia_Ventas_Departamento) — 21 dic 2026
 - [Barras Ventas Margen Subcategoria](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Barras_Ventas_Margen_Subcategoria) — 3 dic 2026
 - [Resaltado Cruzado Deneb](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Resaltado_Cruzado_Deneb) — 3 dic 2026
 - [Segmentador Medidas Parametro Campo](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Segmentador_Medidas_Parametro_Campo) — 3 dic 2026
-- [Treemap Ventas Subcategoria](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Treemap_Ventas_Subcategoria) — 1 dic 2026
-- [Sankey Canal Segmento Categoria](https://github.com/CSalcedoDataBI/PowerBI-Deneb/tree/main/Sankey_Canal_Segmento_Categoria) — 1 dic 2026
 <!-- plantillas:end -->
 
 Todas en [la galería](https://csalcedodatabi.com/deneb)
