@@ -121,6 +121,7 @@ de Anthropic.
 - [PowerBI-Deneb](https://github.com/CSalcedoDataBI/PowerBI-Deneb) — Plantillas Deneb (Vega-Lite) listas para copiar en tus informes. · ★ 13
 - [PowerBI-HTML](https://github.com/CSalcedoDataBI/PowerBI-HTML) — Plantillas HTML Content: medidas DAX que devuelven HTML, con su PBIP de ejemplo.
 - [PowerBI-SVG](https://github.com/CSalcedoDataBI/PowerBI-SVG) — Visuales SVG con DAX: medidas que dibujan rankings, pendientes y pictogramas.
+- [PowerBI-VisualCalculations](https://github.com/CSalcedoDataBI/PowerBI-VisualCalculations) — Cálculos visuales (FIRST, WINDOW, PREVIOUS, RANK) en tableros PBIP listos para abrir.
 
 **Referencias para agentes de IA — plugins de Claude Code**
 
