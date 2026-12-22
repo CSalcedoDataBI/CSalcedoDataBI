@@ -5,6 +5,9 @@ on:
   # so re-running the identical job after merge just doubles the runs per change.
   pull_request:
     branches: [main]
+  # The weekly counters job opens its PR with GITHUB_TOKEN, which does not fire
+  # pull_request; it dispatches this workflow on the PR branch instead.
+  workflow_dispatch:
 
 concurrency:
   group: ci-${{ github.ref }}
