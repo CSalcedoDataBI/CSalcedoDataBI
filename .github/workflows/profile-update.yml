@@ -5,7 +5,8 @@ name: Actualizar README del perfil
 #
 # main esta protegida por un ruleset (PR + check lint-and-test), asi que este job
 # no empuja a main: deja los contadores en la rama fija BRANCH, abre (o reutiliza)
-# un PR y activa el auto-merge. El PR se fusiona solo cuando lint-and-test pasa.
+# un PR, activa el auto-merge y aprueba el CI del PR. Se fusiona solo cuando
+# lint-and-test pasa.
 on:
   schedule:
     - cron: "20 6 * * 1" # lunes 06:20 UTC — 01:20 en Colombia
@@ -19,7 +20,7 @@ concurrency:
 permissions:
   contents: write
   pull-requests: write
-  actions: write # para lanzar CI sobre la rama: un PR abierto con GITHUB_TOKEN no dispara pull_request
+  actions: write # para aprobar el CI del PR, que GitHub deja esperando aprobacion
 
 env:
   BRANCH: chore/profile-counters
@@ -74,4 +75,17 @@ jobs:
           fi
 
           gh pr merge "$pr" --auto --squash --delete-branch
-          gh workflow run ci.yml --ref "$BRANCH"
+
+          # GitHub deja en "action_required" el CI de un PR abierto por el bot;
+          # sin aprobarlo, lint-and-test nunca llega y el auto-merge espera para siempre.
+          sha=$(git rev-parse HEAD)
+          for i in $(seq 1 12); do
+            runs=$(gh run list --workflow ci.yml --commit "$sha" --event pull_request \
+              --json databaseId,conclusion --jq '.[] | select(.conclusion == "action_required") | .databaseId')
+            if [ -n "$runs" ]; then
+              for id in $runs; do gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/$id/approve"; done
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::warning::No CI run waiting for approval was found for $sha"
