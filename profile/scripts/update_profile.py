@@ -56,6 +56,9 @@ REPO_GROUPS: list[tuple[str, list[tuple[str, str]]]] = [
              "Plantillas HTML Content: medidas DAX que devuelven HTML, con su PBIP de ejemplo."),
             ("PowerBI-SVG",
              "Visuales SVG con DAX: medidas que dibujan rankings, pendientes y pictogramas."),
+            ("PowerBI-VisualCalculations",
+             "Cálculos visuales (FIRST, WINDOW, PREVIOUS, RANK) "
+             "en tableros PBIP listos para abrir."),
         ],
     ),
     (

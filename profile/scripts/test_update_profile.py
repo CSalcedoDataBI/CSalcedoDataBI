@@ -32,6 +32,15 @@ def test_template_folders_matches_extension_case_insensitively():
     assert up.template_folders(["Old/Spec.JSON"]) == ["Old"]
 
 
+def test_repos_list_includes_visual_calculations_gallery():
+    lineas = up.render_repos([{"name": "PowerBI-VisualCalculations", "stargazerCount": 0}])
+    assert any(
+        "[PowerBI-VisualCalculations](https://github.com/CSalcedoDataBI/PowerBI-VisualCalculations)"
+        in linea
+        for linea in lineas
+    )
+
+
 def test_activity_count_uses_template_list():
     linea = up.render_actividad({"repos": 1, "commits": 2}, ["p"], ["a", "b"])[0]
     assert "<b>2</b> plantillas Deneb" in linea
